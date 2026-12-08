@@ -1,0 +1,4013 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261117212708Z4D152</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261117212708FZZGMI</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>PARTITURAS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Educación Secundaria Obligatoria</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Fernando Rouco</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Página con acceso a diversos arreglos de partituras para Música de la ESO con arreglos Orff o de banda transportados a do mayor/la menor.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796729947913</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mwl0hnhj-qi19rfjs7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡BIENVENIDO/A!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡BIENVENIDO/A!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡BIENVENIDO/A!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl0hnhj-qi19rfjs7</odePageId>
+      <odeBlockId>block-mwl0tnjb-cff91dpnm</odeBlockId>
+      <blockName>Cómo usar este cuaderno de partituras interactivo</blockName>
+      <iconName>mi-piano</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl0hnhj-qi19rfjs7</odePageId>
+          <odeBlockId>block-mwl0tnjb-cff91dpnm</odeBlockId>
+          <odeIdeviceId>idevice-1794939818085-qzy2hzjro</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el menú de la izquierda encontrarás las obras que vamos a trabajar este curso. Dentro de cada canción tienes todo el material organizado para estudiar tanto en clase como en casa:</p>
+<ol>
+<li>
+<p><strong>Escucha la versión original:</strong> en la página principal de cada obra tienes el vídeo de referencia y la partitura general para conocer la estructura y el carácter de la pieza.</p>
+</li>
+<li>
+<p><strong>Entra en tu instrumento:</strong> despliega la canción en el menú lateral y selecciona tu parte (Glockenspiel, Metalófono, Xilófono, Bajo o Batería).</p>
+</li>
+<li>
+<p><strong>Estudia con el vídeo guía:</strong> dale al play para ver tu partitura en movimiento junto con el teclado iluminado y escuchar exactamente cómo suena tu papel. (Truco: si un pasaje va muy rápido, pulsa el icono de la rueda dentada en el reproductor para bajar la velocidad).</p>
+</li>
+<li>
+<p><strong>Descarga tu partitura:</strong> debajo del vídeo tienes tu <em>particella</em> en formato PDF lista para leer con calma o imprimir si la necesitas en papel.</p>
+</li>
+<li>
+<p><strong>¿Quieres practicar con tu móvil/tablet?</strong> Si tienes MuseScore instalado en tu ordenador o tablet, puedes abrir el enlace directo a la obra para practicar con la app.</p>
+</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794939818085-qzy2hzjro","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el menú de la izquierda encontrarás las obras que vamos a trabajar este curso. Dentro de cada canción tienes todo el material organizado para estudiar tanto en clase como en casa:</p>\n<ol>\n<li>\n<p><strong>Escucha la versión original:</strong> en la página principal de cada obra tienes el vídeo de referencia y la partitura general para conocer la estructura y el carácter de la pieza.</p>\n</li>\n<li>\n<p><strong>Entra en tu instrumento:</strong> despliega la canción en el menú lateral y selecciona tu parte (Glockenspiel, Metalófono, Xilófono, Bajo o Batería).</p>\n</li>\n<li>\n<p><strong>Estudia con el vídeo guía:</strong> dale al play para ver tu partitura en movimiento junto con el teclado iluminado y escuchar exactamente cómo suena tu papel. (Truco: si un pasaje va muy rápido, pulsa el icono de la rueda dentada en el reproductor para bajar la velocidad).</p>\n</li>\n<li>\n<p><strong>Descarga tu partitura:</strong> debajo del vídeo tienes tu <em>particella</em> en formato PDF lista para leer con calma o imprimir si la necesitas en papel.</p>\n</li>\n<li>\n<p><strong>¿Quieres practicar con tu móvil/tablet?</strong> Si tienes MuseScore instalado en tu ordenador o tablet, puedes abrir el enlace directo a la obra para practicar con la app.</p>\n</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwl0hnhj-qi19rfjs7</odePageId>
+      <odeBlockId>block-mwl0icpf-737xd70fr</odeBlockId>
+      <blockName>¡Prepárate!</blockName>
+      <iconName>mi-apps</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl0hnhj-qi19rfjs7</odePageId>
+          <odeBlockId>block-mwl0icpf-737xd70fr</odeBlockId>
+          <odeIdeviceId>idevice-1794939290834-0u7zo6iyu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Enlaces de interés:</p>
+<ul>
+<li><a href="https://musescore.com/?srsltid=AYCX9vIftkLfjPEM7Km8IlK3znJrAG0as7exmR-hipmsh3Hzzjx6m2pR" target="_blank" title="" rel="noopener">Página oficial de Musescore.</a></li>
+<li><a href="https://musescore.org/es" target="_blank" title="" rel="noopener">Descarga del software Musescore para MAC, Windows y Linux.</a></li>
+<li title="">Musescore en <a href="https://apps.apple.com/us/app/musescore-sheet-music-chords/id835731296" target="_blank" rel="noopener">Apple Store</a> para iPad e iPhone.</li>
+<li title="">Musescore en <a href="https://play.google.com/store/apps/details?id=com.musescore.playerlite&amp;hl=es" target="_blank" rel="noopener">Google Play</a> para Android.</li>
+</ul>
+<p style="text-align: center;"><strong></strong></p>
+<p style="text-align: center;"><strong>¡IMPORTANTE!</strong> No es necesario realizar ninguna suscripción de pago en las páginas de Musescore. Todo el contenido que vamos a utilizar es gratuito.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794939290834-0u7zo6iyu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Enlaces de interés:</p>\n<ul>\n<li><a href=\"https://musescore.com/?srsltid=AYCX9vIftkLfjPEM7Km8IlK3znJrAG0as7exmR-hipmsh3Hzzjx6m2pR\" target=\"_blank\" title=\"\" rel=\"noopener\">Página oficial de Musescore.</a></li>\n<li><a href=\"https://musescore.org/es\" target=\"_blank\" title=\"\" rel=\"noopener\">Descarga del software Musescore para MAC, Windows y Linux.</a></li>\n<li title=\"\">Musescore en <a href=\"https://apps.apple.com/us/app/musescore-sheet-music-chords/id835731296\" target=\"_blank\" rel=\"noopener\">Apple Store</a> para iPad e iPhone.</li>\n<li title=\"\">Musescore en <a href=\"https://play.google.com/store/apps/details?id=com.musescore.playerlite&amp;hl=es\" target=\"_blank\" rel=\"noopener\">Google Play</a> para Android.</li>\n</ul>\n<p style=\"text-align: center;\"><strong></strong></p>\n<p style=\"text-align: center;\"><strong>¡IMPORTANTE!</strong> No es necesario realizar ninguna suscripción de pago en las páginas de Musescore. Todo el contenido que vamos a utilizar es gratuito.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwl0hnhj-qi19rfjs7</odePageId>
+      <odeBlockId>block-mwl0ht7d-6z0pp3dha</odeBlockId>
+      <blockName>¡Primeros Pasos!</blockName>
+      <iconName>video</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl0hnhj-qi19rfjs7</odePageId>
+          <odeBlockId>block-mwl0ht7d-6z0pp3dha</odeBlockId>
+          <odeIdeviceId>idevice-1794939265561-xebul70cr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;">TUTORIAL DE CÓMO USAR ESTA PÁGINA</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794939265561-xebul70cr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\">TUTORIAL DE CÓMO USAR ESTA PÁGINA</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Gigi D&apos;Agostino - L&apos;amour Tojours (2000)</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Gigi D&apos;Agostino - L&apos;amour Tojours (2000)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Gigi D&apos;Agostino - L&apos;amour Tojours (2000)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Gigi D&apos;Agostino - L&apos;amour Tojours (2000)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odePageId>
+      <odeBlockId>block-mwl0be40-296kaktpx</odeBlockId>
+      <blockName>Compositor e historia</blockName>
+      <iconName>mi-books_movies_and_music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odePageId>
+          <odeBlockId>block-mwl0be40-296kaktpx</odeBlockId>
+          <odeIdeviceId>idevice-1794938966062-49z3d8m89</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure exe-media position-center" style="width: 560px;" id="fig_vuoxrke0y"><iframe width="560" height="314" src="https://www.youtube.com/embed/w15oWDh02K4?si=Uc_1tKq5xQEBmbEF" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe>
+<figcaption class="figcaption"><span class="title"><em>L'amour Toujours</em></span></figcaption>
+</figure>
+<p>Es una canción del disc-jockey y productor italiano Gigi D'Agostino que fue incluida en el álbum homónimo como el segundo sencillo del mismo. Es el mayor éxito del artista, y tiene como vocalista al cantautor británico Ola Onabulé, presente en todas las versiones de la canción. Es del género Italo dance y fue estrenada en el año 2000.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794938966062-49z3d8m89","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure exe-media position-center\" style=\"width: 560px;\" id=\"fig_vuoxrke0y\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/w15oWDh02K4?si=Uc_1tKq5xQEBmbEF\" allowfullscreen=\"allowfullscreen\" data-mce-fragment=\"1\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>L'amour Toujours</em></span></figcaption>\n</figure>\n<p>Es una canción del disc-jockey y productor italiano Gigi D'Agostino que fue incluida en el álbum homónimo como el segundo sencillo del mismo. Es el mayor éxito del artista, y tiene como vocalista al cantautor británico Ola Onabulé, presente en todas las versiones de la canción. Es del género Italo dance y fue estrenada en el año 2000.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odePageId>
+      <odeBlockId>block-mwl143ky-0e3akn8x2</odeBlockId>
+      <blockName>PARTITURA COMPLETA</blockName>
+      <iconName>mi-queue_music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odePageId>
+          <odeBlockId>block-mwl143ky-0e3akn8x2</odeBlockId>
+          <odeIdeviceId>idevice-1794940305440-oypd1jfim</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>MUSESCORE</h3>
+<p><iframe width="100%" height="394" id="score-iframe" src="https://musescore.com/user/36438217/scores/40572048/embed" frameborder="0" allowfullscreen="allowfullscreen" allow="autoplay; fullscreen"></iframe><span><a href="https://musescore.com/user/36438217/scores/40572048/s/hJ-bZR" target="_blank" rel="noopener">L'amour toujours – Gigi D'Agostino</a> by <a href="https://musescore.com/user/36438217">Fernando Rouco</a></span></p>
+<h3>AUDIO</h3>
+<p><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/LAmourToujours/LT.mp3"></audio></p>
+<h3>PDF + IMPRIMIR</h3>
+<p><iframe width="800" height="600" src="{{context_path}}/content/resources/LAmourToujours/LT.pdf"></iframe><a href="{{context_path}}/content/resources/LAmourToujours/LT.pdf" title="LT.pdf"></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794940305440-oypd1jfim","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>MUSESCORE</h3>\n<p><iframe width=\"100%\" height=\"394\" id=\"score-iframe\" src=\"https://musescore.com/user/36438217/scores/40572048/embed\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" allow=\"autoplay; fullscreen\"></iframe><span><a href=\"https://musescore.com/user/36438217/scores/40572048/s/hJ-bZR\" target=\"_blank\" rel=\"noopener\">L'amour toujours – Gigi D'Agostino</a> by <a href=\"https://musescore.com/user/36438217\">Fernando Rouco</a></span></p>\n<h3>AUDIO</h3>\n<p><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/LAmourToujours/LT.mp3\"></audio></p>\n<h3>PDF + IMPRIMIR</h3>\n<p><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/LAmourToujours/LT.pdf\"></iframe><a href=\"{{context_path}}/content/resources/LAmourToujours/LT.pdf\" title=\"LT.pdf\"></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl0em8b-490ii7cki</odePageId>
+  <odeParentPageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odeParentPageId>
+  <pageName>Glockenspiel 1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Glockenspiel 1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl0em8b-490ii7cki</odePageId>
+      <odeBlockId>block-mwl0enz8-zlbj3gb46</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl0em8b-490ii7cki</odePageId>
+          <odeBlockId>block-mwl0enz8-zlbj3gb46</odeBlockId>
+          <odeIdeviceId>idevice-1794939118819-991otmzyc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO</h3>
+<h3><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/LAmourToujours/LT-Glocken1.mp3"></audio><br /></h3>
+<h3><br /></h3>
+<h3>VIDEO</h3>
+<h3><iframe width="560" height="314" src="https://www.youtube.com/embed/SLFmEXc9nL4?si=JuCmglgp4UXXcRUL" allowfullscreen="allowfullscreen"></iframe><br /></h3>
+<h3><br /></h3>
+<h3>PDF</h3>
+<h3><iframe width="800" height="600" src="{{context_path}}/content/resources/LAmourToujours/LT-Glockenspiel_1.pdf"></iframe> </h3>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794939118819-991otmzyc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO</h3>\n<h3><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Glocken1.mp3\"></audio><br /></h3>\n<h3><br /></h3>\n<h3>VIDEO</h3>\n<h3><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/SLFmEXc9nL4?si=JuCmglgp4UXXcRUL\" allowfullscreen=\"allowfullscreen\"></iframe><br /></h3>\n<h3><br /></h3>\n<h3>PDF</h3>\n<h3><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Glockenspiel_1.pdf\"></iframe> </h3>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl2ugbj-n3nvz16eh</odePageId>
+  <odeParentPageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odeParentPageId>
+  <pageName>Glockenspiel 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl2ugbj-n3nvz16eh</odePageId>
+      <odeBlockId>block-mwl2uoy4-yfb88cum1</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl2ugbj-n3nvz16eh</odePageId>
+          <odeBlockId>block-mwl2uoy4-yfb88cum1</odeBlockId>
+          <odeIdeviceId>idevice-1794943225803-rvb5uzgf1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/LAmourToujours/LT-Glocken2.mp3"></audio> </h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/LvAzd3IICZo?si=jhhat6dRHVdLvzX9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/LAmourToujours/LT-Glockenspiel_2.pdf"></iframe>  </h3>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1794943225803-rvb5uzgf1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Glocken2.mp3\"></audio> </h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/LvAzd3IICZo?si=jhhat6dRHVdLvzX9\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Glockenspiel_2.pdf\"></iframe>  </h3>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl2ww2b-s0kjbwg6a</odePageId>
+  <odeParentPageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odeParentPageId>
+  <pageName>Xilófono Soprano</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl2ww2b-s0kjbwg6a</odePageId>
+      <odeBlockId>block-mwl2x2cy-6dgy4wsbh</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl2ww2b-s0kjbwg6a</odePageId>
+          <odeBlockId>block-mwl2x2cy-6dgy4wsbh</odeBlockId>
+          <odeIdeviceId>idevice-mwl2x2cz-dvyrbs3k1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_S.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/0RkdcAuqRBc?list=PLWylBOKS-ZjA&amp;index=5" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_S.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl2x2cz-dvyrbs3k1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_S.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/0RkdcAuqRBc?list=PLWylBOKS-ZjA&amp;index=5\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_S.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl2z1zc-n3kys2pti</odePageId>
+  <odeParentPageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odeParentPageId>
+  <pageName>Metalófono Soprano</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl2z1zc-n3kys2pti</odePageId>
+      <odeBlockId>block-mwl2z5sf-nyyw3vkwo</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl2z1zc-n3kys2pti</odePageId>
+          <odeBlockId>block-mwl2z5sf-nyyw3vkwo</odeBlockId>
+          <odeIdeviceId>idevice-mwl2z5sf-vp31d7ygy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_S.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/niPZT9WT6C0?list=PLWylBOKS-ZjA&amp;index=4" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_S.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl2z5sf-vp31d7ygy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_S.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/niPZT9WT6C0?list=PLWylBOKS-ZjA&amp;index=4\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_S.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwl2z1zc-n3kys2pti</odePageId>
+      <odeBlockId>block-mwl30mjl-mflxs1lcm</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl30hdd-2qnj6ochs</odePageId>
+  <odeParentPageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odeParentPageId>
+  <pageName>Xilófono Alto</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl30hdd-2qnj6ochs</odePageId>
+      <odeBlockId>block-mwl30qqe-c7tqu7loz</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl30hdd-2qnj6ochs</odePageId>
+          <odeBlockId>block-mwl30qqe-c7tqu7loz</odeBlockId>
+          <odeIdeviceId>idevice-mwl30mjl-e59tlv05r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_A.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/Tfk6p9uPWaM?list=PLWylBOKS-ZjA&amp;index=6" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_A.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl30mjl-e59tlv05r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_A.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/Tfk6p9uPWaM?list=PLWylBOKS-ZjA&amp;index=6\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_A.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl32dxq-2uy7qbut0</odePageId>
+  <odeParentPageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odeParentPageId>
+  <pageName>Metalófono Alto</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl32dxq-2uy7qbut0</odePageId>
+      <odeBlockId>block-mwl324kl-ges25bbki</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl32dxq-2uy7qbut0</odePageId>
+          <odeBlockId>block-mwl324kl-ges25bbki</odeBlockId>
+          <odeIdeviceId>idevice-mwl324kl-uoe4q2m93</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_A.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/KkG_uo69zhY?list=PLWylBOKS-ZjA&amp;index=7" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_A.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl324kl-uoe4q2m93","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_A.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/KkG_uo69zhY?list=PLWylBOKS-ZjA&amp;index=7\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_A.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl33vzk-3aj62l1h8</odePageId>
+  <odeParentPageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odeParentPageId>
+  <pageName>Xilófono Bajo</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl33vzk-3aj62l1h8</odePageId>
+      <odeBlockId>block-mwl3471u-6uszlit9t</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl33vzk-3aj62l1h8</odePageId>
+          <odeBlockId>block-mwl3471u-6uszlit9t</odeBlockId>
+          <odeIdeviceId>idevice-mwl3471u-sz4cfh8rs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_B.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/aNlgIQOl0AQ?list=PLWylBOKS-ZjA&amp;index=8" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_B.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl3471u-sz4cfh8rs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_B.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/aNlgIQOl0AQ?list=PLWylBOKS-ZjA&amp;index=8\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Xilofono_B.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl34172-sq3nodbfn</odePageId>
+  <odeParentPageId>55a10d7f-8ba1-40fc-b69d-62810e861923</odeParentPageId>
+  <pageName>Metalófono Bajo</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Metalófono Bajo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl34172-sq3nodbfn</odePageId>
+      <odeBlockId>block-mwl344yf-j8p049ivk</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl34172-sq3nodbfn</odePageId>
+          <odeBlockId>block-mwl344yf-j8p049ivk</odeBlockId>
+          <odeIdeviceId>idevice-mwl344yf-6d4sk6c8w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_B.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/Bzjft_wL7qk?list=PLWylBOKS-ZjA&amp;index=9" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_B.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl344yf-6d4sk6c8w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_B.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/Bzjft_wL7qk?list=PLWylBOKS-ZjA&amp;index=9\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/LAmourToujours/LT-Metalofono_B.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdkvgjn-y6tfva4ph</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Shakira ft. Wyclef Jean - Hips Don&apos;t Lie (2005)</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Shakira ft. Wyclef Jean - Hips Don&apos;t Lie (2005)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Shakira ft. Wyclef Jean - Hips Don&apos;t Lie (2005)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Shakira ft. Wyclef Jean - Hips Don&apos;t Lie (2005)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjn-y6tfva4ph</odePageId>
+      <odeBlockId>block-mxdkvgjn-er9l6eq3h</odeBlockId>
+      <blockName>Compositor e historia</blockName>
+      <iconName>mi-books_movies_and_music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjn-y6tfva4ph</odePageId>
+          <odeBlockId>block-mxdkvgjn-er9l6eq3h</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjn-p4wp1osrr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure exe-media position-center" style="width: 560px;"><iframe width="560" height="314" src="https://www.youtube.com/embed/DUT5rEU6pqM" allowfullscreen="allowfullscreen"></iframe>
+<figcaption class="figcaption"><span class="title"><em>Hips Don't Lie</em></span></figcaption>
+</figure>
+<p><em>Hips Don't Lie</em> es una canción interpretada por Shakira con la colaboración del rapero haitiano Wyclef Jean. La canción contiene un sample de la canción <em>Amores como el nuestro</em> de Jerry Rivera y es un cover del tema <em>Dance Like This</em> del mismo Wyclef Jean.</p>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 49.9598%;"><iframe width="560" height="314" src="https://www.youtube.com/embed/sJqDmVekMWU?list=RDsJqDmVekMWU&amp;start_radio=1" allowfullscreen="allowfullscreen"></iframe></td>
+<td style="width: 49.9598%;"><iframe width="560" height="314" src="https://www.youtube.com/embed/J5R0ATQePcs?list=RDJ5R0ATQePcs&amp;start_radio=1" allowfullscreen="allowfullscreen"></iframe></td>
+</tr>
+<tr>
+<td style="width: 49.9598%; text-align: center;">Sample de vientos metales (1992)</td>
+<td style="width: 49.9598%; text-align: center;">Canción original de Wyclef Jean sin Shakira (2004)</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>La canción original está en la tonalidad de Bb menor, pero ha sido transportada a Am para facilitar la interpretación y lectura.</p>
+<p><strong>Audio original que acompaña la interpretación:</strong></p>
+<p>Con metrónomo</p>
+<p><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLieAm.mp3"></audio></p>
+<p>Sin metrónomo</p>
+<p><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLieAmNoClick.mp3"></audio></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjn-p4wp1osrr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure exe-media position-center\" style=\"width: 560px;\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/DUT5rEU6pqM\" allowfullscreen=\"allowfullscreen\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Hips Don't Lie</em></span></figcaption>\n</figure>\n<p><em>Hips Don't Lie</em> es una canción interpretada por Shakira con la colaboración del rapero haitiano Wyclef Jean. La canción contiene un sample de la canción <em>Amores como el nuestro</em> de Jerry Rivera y es un cover del tema <em>Dance Like This</em> del mismo Wyclef Jean.</p>\n<table border=\"0\" style=\"width: 100%;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9598%;\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/sJqDmVekMWU?list=RDsJqDmVekMWU&amp;start_radio=1\" allowfullscreen=\"allowfullscreen\"></iframe></td>\n<td style=\"width: 49.9598%;\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/J5R0ATQePcs?list=RDJ5R0ATQePcs&amp;start_radio=1\" allowfullscreen=\"allowfullscreen\"></iframe></td>\n</tr>\n<tr>\n<td style=\"width: 49.9598%; text-align: center;\">Sample de vientos metales (1992)</td>\n<td style=\"width: 49.9598%; text-align: center;\">Canción original de Wyclef Jean sin Shakira (2004)</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p>La canción original está en la tonalidad de Bb menor, pero ha sido transportada a Am para facilitar la interpretación y lectura.</p>\n<p><strong>Audio original que acompaña la interpretación:</strong></p>\n<p>Con metrónomo</p>\n<p><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLieAm.mp3\"></audio></p>\n<p>Sin metrónomo</p>\n<p><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLieAmNoClick.mp3\"></audio></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjn-y6tfva4ph</odePageId>
+      <odeBlockId>block-mxdkvgjn-bsbo0gad9</odeBlockId>
+      <blockName>PARTITURA COMPLETA</blockName>
+      <iconName>mi-queue_music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjn-y6tfva4ph</odePageId>
+          <odeBlockId>block-mxdkvgjn-bsbo0gad9</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjn-74p6w8xh7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>MUSESCORE</h3>
+<p><iframe width="100%" height="394" id="score-iframe" src="https://musescore.com/user/36438217/scores/41592798/embed" frameborder="0" allowfullscreen="allowfullscreen" allow="autoplay; fullscreen"></iframe><span><a href="https://musescore.com/user/36438217/scores/41592798/s/PRYOoj" target="_blank" rel="noopener">Hips Don't Lie – Shakira Featuring Wyclef Jean</a> by <a href="https://musescore.com/user/36438217">Fernando Rouco</a></span></p>
+<h3>AUDIO</h3>
+<p>Con claqueta:</p>
+<p><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-Complete.mp3"></audio></p>
+<h3>PDF + IMPRIMIR</h3>
+<p><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie.pdf"></iframe><a href="{{context_path}}/content/resources/LAmourToujours/LT.pdf" title="LT.pdf"></a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjn-74p6w8xh7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>MUSESCORE</h3>\n<p><iframe width=\"100%\" height=\"394\" id=\"score-iframe\" src=\"https://musescore.com/user/36438217/scores/41592798/embed\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" allow=\"autoplay; fullscreen\"></iframe><span><a href=\"https://musescore.com/user/36438217/scores/41592798/s/PRYOoj\" target=\"_blank\" rel=\"noopener\">Hips Don't Lie – Shakira Featuring Wyclef Jean</a> by <a href=\"https://musescore.com/user/36438217\">Fernando Rouco</a></span></p>\n<h3>AUDIO</h3>\n<p>Con claqueta:</p>\n<p><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-Complete.mp3\"></audio></p>\n<h3>PDF + IMPRIMIR</h3>\n<p><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie.pdf\"></iframe><a href=\"{{context_path}}/content/resources/LAmourToujours/LT.pdf\" title=\"LT.pdf\"></a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdkvgjo-7d3yb9eff</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Glockenspiel 1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjo-7d3yb9eff</odePageId>
+      <odeBlockId>block-mxdkvgjo-uc7pdubho</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjo-7d3yb9eff</odePageId>
+          <odeBlockId>block-mxdkvgjo-uc7pdubho</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjo-uw9wen15w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO</h3>
+<h3><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-Glock1.mp3"></audio><br /></h3>
+<h3><br /></h3>
+<h3>VIDEO</h3>
+<h3><iframe width="560" height="314" src="https://www.youtube.com/embed/CYXXPBJ12OM?list=PLUKYHEJ7GFBI&amp;index=3" allowfullscreen="allowfullscreen"></iframe><br /></h3>
+<h3><br /></h3>
+<h3>PDF</h3>
+<h3><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-Glock1.pdf"></iframe> </h3>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjo-uw9wen15w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO</h3>\n<h3><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-Glock1.mp3\"></audio><br /></h3>\n<h3><br /></h3>\n<h3>VIDEO</h3>\n<h3><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/CYXXPBJ12OM?list=PLUKYHEJ7GFBI&amp;index=3\" allowfullscreen=\"allowfullscreen\"></iframe><br /></h3>\n<h3><br /></h3>\n<h3>PDF</h3>\n<h3><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-Glock1.pdf\"></iframe> </h3>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdkvgjp-com6etyok</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Glockenspiel 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjp-com6etyok</odePageId>
+      <odeBlockId>block-mxdkvgjp-b2k00aoru</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjp-com6etyok</odePageId>
+          <odeBlockId>block-mxdkvgjp-b2k00aoru</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjp-rrvch9hwm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-Glock2.mp3"></audio> </h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/4svYaijxPvI?list=PLUKYHEJ7GFBI&amp;index=2" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-Glock2.pdf"></iframe>  </h3>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjp-rrvch9hwm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-Glock2.mp3\"></audio> </h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/4svYaijxPvI?list=PLUKYHEJ7GFBI&amp;index=2\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-Glock2.pdf\"></iframe>  </h3>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdkvgjp-d5uclwq06</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Xilófono Soprano</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjp-d5uclwq06</odePageId>
+      <odeBlockId>block-mxdkvgjp-ux9h71m61</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjp-d5uclwq06</odePageId>
+          <odeBlockId>block-mxdkvgjp-ux9h71m61</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjp-befnemcxr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-XilS.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/mwRUiVbU51M?list=PLUKYHEJ7GFBI&amp;index=3" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-XilS.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjp-befnemcxr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-XilS.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/mwRUiVbU51M?list=PLUKYHEJ7GFBI&amp;index=3\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-XilS.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdkvgjp-zpcr0fjt8</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Metalófono Soprano</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjp-zpcr0fjt8</odePageId>
+      <odeBlockId>block-mxdkvgjp-ckqxq272m</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjp-zpcr0fjt8</odePageId>
+          <odeBlockId>block-mxdkvgjp-ckqxq272m</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjp-z315cxhe7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-MetS.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/mmQoO6gxs84?list=PLUKYHEJ7GFBI&amp;index=4" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-MetS.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjp-z315cxhe7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-MetS.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/mmQoO6gxs84?list=PLUKYHEJ7GFBI&amp;index=4\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-MetS.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjp-zpcr0fjt8</odePageId>
+      <odeBlockId>block-mxdkvgjq-9sgd1vunc</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdkvgjq-1ncmcik8z</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Xilófono Alto</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjq-1ncmcik8z</odePageId>
+      <odeBlockId>block-mxdkvgjq-mtvg20dut</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjq-1ncmcik8z</odePageId>
+          <odeBlockId>block-mxdkvgjq-mtvg20dut</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjq-lwodrwsig</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-XilA.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/gBif860NHBA?list=PLUKYHEJ7GFBI&amp;index=5&amp;pp=iAQB8AUBsAgC" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-XilA.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjq-lwodrwsig","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-XilA.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/gBif860NHBA?list=PLUKYHEJ7GFBI&amp;index=5&amp;pp=iAQB8AUBsAgC\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-XilA.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdkvgjq-h2wzi1id3</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Metalófono Alto</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjq-h2wzi1id3</odePageId>
+      <odeBlockId>block-mxdkvgjq-kym4z4nsn</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjq-h2wzi1id3</odePageId>
+          <odeBlockId>block-mxdkvgjq-kym4z4nsn</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjq-wshm3ic1r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-MetA.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/qO4sHzKV490?si=CUMjOGH8KcTXY-uG" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-MetA.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjq-wshm3ic1r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-MetA.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/qO4sHzKV490?si=CUMjOGH8KcTXY-uG\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-MetA.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdkvgjr-25nfyg5g7</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Xilófono Bajo</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjr-25nfyg5g7</odePageId>
+      <odeBlockId>block-mxdkvgjr-fb90mvt05</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjr-25nfyg5g7</odePageId>
+          <odeBlockId>block-mxdkvgjr-fb90mvt05</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjr-94lqtdygm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-XilB.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/XrwsFx8GPZM?si=Xp5P2X0_R_rTl5nO" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-XilB.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjr-94lqtdygm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-XilB.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/XrwsFx8GPZM?si=Xp5P2X0_R_rTl5nO\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-XilB.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdkvgjr-1ulmx71ak</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Metalófono Bajo</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdkvgjr-1ulmx71ak</odePageId>
+      <odeBlockId>block-mxdkvgjr-aclfzpbhf</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdkvgjr-1ulmx71ak</odePageId>
+          <odeBlockId>block-mxdkvgjr-aclfzpbhf</odeBlockId>
+          <odeIdeviceId>idevice-mxdkvgjr-bqce2dif4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-MetB.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/6-MvWj51Q7k?si=Mc-_UpaZRXx-EMbG" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-MetB.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdkvgjr-bqce2dif4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-MetB.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/6-MvWj51Q7k?si=Mc-_UpaZRXx-EMbG\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-MetB.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdn9h31-x3j0bxz6y</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Piano</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Piano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Piano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Piano</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdn9h31-x3j0bxz6y</odePageId>
+      <odeBlockId>block-mxdn9h31-7duzyfdl6</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdn9h31-x3j0bxz6y</odePageId>
+          <odeBlockId>block-mxdn9h31-7duzyfdl6</odeBlockId>
+          <odeIdeviceId>idevice-mxdn9h31-lyh7msyka</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-Piano.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/spkLB2HoSL0?si=J-j3yWaZcaG6DcZw" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-Piano.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdn9h31-lyh7msyka","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-Piano.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/spkLB2HoSL0?si=J-j3yWaZcaG6DcZw\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-Piano.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdnalnn-qtp9sqv2v</odePageId>
+  <odeParentPageId>page-mxdkvgjn-y6tfva4ph</odeParentPageId>
+  <pageName>Bajo eléctrico</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Bajo eléctrico</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Bajo eléctrico</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Bajo eléctrico</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdnalnn-qtp9sqv2v</odePageId>
+      <odeBlockId>block-mxdnalnn-i45x5ypl8</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdnalnn-qtp9sqv2v</odePageId>
+          <odeBlockId>block-mxdnalnn-i45x5ypl8</odeBlockId>
+          <odeIdeviceId>idevice-mxdnalnn-qofvtsxle</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/HipsDontLie/HDL-Bajo.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/z3Y3KUnWk0s?si=VSeXKB_ZFxq5Zj3i" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/HipsDontLie/HipsDontLie-Bajo.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdnalnn-qofvtsxle","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/HipsDontLie/HDL-Bajo.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/z3Y3KUnWk0s?si=VSeXKB_ZFxq5Zj3i\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/HipsDontLie/HipsDontLie-Bajo.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl3a9i7-3wl078dlx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Hans Zimmer - The Dream is Lost (2024)</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hans Zimmer - The Dream is Lost (2024)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hans Zimmer - Gladiator</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Hans Zimmer - The Dream is Lost (2024)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl3a9i7-3wl078dlx</odePageId>
+      <odeBlockId>block-mwl3a9i7-7sb9fakfd</odeBlockId>
+      <blockName>Compositor e historia</blockName>
+      <iconName>mi-books_movies_and_music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl3a9i7-3wl078dlx</odePageId>
+          <odeBlockId>block-mwl3a9i7-7sb9fakfd</odeBlockId>
+          <odeIdeviceId>idevice-mwl3a9i7-0ky0o4yxq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure exe-media position-center" style="width: 560px;"><iframe width="560" height="314" src="https://www.youtube.com/embed/Omlmv26P0to" allowfullscreen="allowfullscreen"></iframe>
+<figcaption class="figcaption"><span class="title"><em>The Dream is Lost</em></span></figcaption>
+</figure>
+<p>Esta pieza llamada <em>The Dream is Lost</em> pertenece a la película de <em>Gladiator II (2024)</em>, secuela de <em>Gladiator (2000)</em>. La partitura original es de Hans Zimmer, aunque para la secuela ha sido compuesta por Harry Gregson-Williams.</p>
+<p>La original está compuesta en Si menor, pero usaremos un arreglo en Re Menor para facilitar la lectura de la partitura.</p>
+<p>Aquí está el audio que acompaña la partitura.</p>
+<p><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/TheDreamIsLost/TheDreamIsLost-Am.mp3"></audio></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl3a9i7-0ky0o4yxq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure exe-media position-center\" style=\"width: 560px;\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/Omlmv26P0to\" allowfullscreen=\"allowfullscreen\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>The Dream is Lost</em></span></figcaption>\n</figure>\n<p>Esta pieza llamada <em>The Dream is Lost</em> pertenece a la película de <em>Gladiator II (2024)</em>, secuela de <em>Gladiator (2000)</em>. La partitura original es de Hans Zimmer, aunque para la secuela ha sido compuesta por Harry Gregson-Williams.</p>\n<p>La original está compuesta en Si menor, pero usaremos un arreglo en Re Menor para facilitar la lectura de la partitura.</p>\n<p>Aquí está el audio que acompaña la partitura.</p>\n<p><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/TheDreamIsLost/TheDreamIsLost-Am.mp3\"></audio></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwl3a9i7-3wl078dlx</odePageId>
+      <odeBlockId>block-mwl3a9i7-84hhv54it</odeBlockId>
+      <blockName>PARTITURA COMPLETA</blockName>
+      <iconName>mi-queue_music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl3a9i7-3wl078dlx</odePageId>
+          <odeBlockId>block-mwl3a9i7-84hhv54it</odeBlockId>
+          <odeIdeviceId>idevice-mwl3a9i7-cvqtmqmnh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>MUSESCORE</h3>
+<p><iframe width="100%" height="394" id="score-iframe" src="https://musescore.com/user/36438217/scores/40575924/embed" frameborder="0" allowfullscreen="allowfullscreen" allow="autoplay; fullscreen"></iframe><span><a href="https://musescore.com/user/36438217/scores/40575924/s/vYxaj6" target="_blank" rel="noopener">The Dream Is Lost – Harry Gregson-Williams</a> by <a href="https://musescore.com/user/36438217">Fernando Rouco</a></span></p>
+<h3>AUDIO</h3>
+<p><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/TheDreamIsLost/TDIL.mp3"></audio></p>
+<h3>PDF + IMPRIMIR</h3>
+<p><iframe width="800" height="600" src="{{context_path}}/content/resources/TheDreamIsLost/TDIL.pdf"></iframe><a href="{{context_path}}/content/resources/LAmourToujours/LT.pdf" title="LT.pdf"></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl3a9i7-cvqtmqmnh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>MUSESCORE</h3>\n<p><iframe width=\"100%\" height=\"394\" id=\"score-iframe\" src=\"https://musescore.com/user/36438217/scores/40575924/embed\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" allow=\"autoplay; fullscreen\"></iframe><span><a href=\"https://musescore.com/user/36438217/scores/40575924/s/vYxaj6\" target=\"_blank\" rel=\"noopener\">The Dream Is Lost – Harry Gregson-Williams</a> by <a href=\"https://musescore.com/user/36438217\">Fernando Rouco</a></span></p>\n<h3>AUDIO</h3>\n<p><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/TheDreamIsLost/TDIL.mp3\"></audio></p>\n<h3>PDF + IMPRIMIR</h3>\n<p><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/TheDreamIsLost/TDIL.pdf\"></iframe><a href=\"{{context_path}}/content/resources/LAmourToujours/LT.pdf\" title=\"LT.pdf\"></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxbug6tc-xb89eq4nn</odePageId>
+  <odeParentPageId>page-mwl3a9i7-3wl078dlx</odeParentPageId>
+  <pageName>Glock. 1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glock. 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glock. 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Glock. 1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxbug6tc-xb89eq4nn</odePageId>
+      <odeBlockId>block-mxbug6tc-i5f689vpw</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbug6tc-xb89eq4nn</odePageId>
+          <odeBlockId>block-mxbug6tc-i5f689vpw</odeBlockId>
+          <odeIdeviceId>idevice-mxbug6tc-a2owfirfv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_1.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/h2crx1mYHTs" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/TheDreamIsLost/TDIL-Glock.Met.Xil..pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxbug6tc-a2owfirfv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_1.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/h2crx1mYHTs\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/TheDreamIsLost/TDIL-Glock.Met.Xil..pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxbug6tc-9t5utl73g</odePageId>
+  <odeParentPageId>page-mwl3a9i7-3wl078dlx</odeParentPageId>
+  <pageName>Glockenspiel 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxbug6tc-9t5utl73g</odePageId>
+      <odeBlockId>block-mxbug6tc-cknl4duz9</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbug6tc-9t5utl73g</odePageId>
+          <odeBlockId>block-mxbug6tc-cknl4duz9</odeBlockId>
+          <odeIdeviceId>idevice-mxbug6tc-1r6b16ei6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/TheDreamIsLost/TDIL-Glockenspiel_2.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/zBkj5FTxD7Y" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/TheDreamIsLost/TDIL-Glockenspiel_2.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl4x0o5-b6ot53ram","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/TheDreamIsLost/TDIL-Glockenspiel_2.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/zBkj5FTxD7Y\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/TheDreamIsLost/TDIL-Glockenspiel_2.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxbug6td-9hw09sbgc</odePageId>
+  <odeParentPageId>page-mwl3a9i7-3wl078dlx</odeParentPageId>
+  <pageName>Metalófono y Xilófono Bajo</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono y Xilófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono y Xilófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxbug6td-9hw09sbgc</odePageId>
+      <odeBlockId>block-mxbug6td-s1fk37v84</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbug6td-9hw09sbgc</odePageId>
+          <odeBlockId>block-mxbug6td-s1fk37v84</odeBlockId>
+          <odeIdeviceId>idevice-mxbug6td-eadwcqddn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/TheDreamIsLost/TDIL-Xil_Met_Bajo.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/Z25USFWb0nc" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/TheDreamIsLost/TDIL-Xil_Met_Bajo.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl4hs4z-1du6o84ft","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/TheDreamIsLost/TDIL-Xil_Met_Bajo.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/Z25USFWb0nc\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/TheDreamIsLost/TDIL-Xil_Met_Bajo.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxbug6ta-an6bra60h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Hans Zimmer - Davy Jones (2006)</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hans Zimmer - Davy Jones (2006)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Hans Zimmer - Davy Jones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Hans Zimmer - Davy Jones (2006)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxbug6ta-an6bra60h</odePageId>
+      <odeBlockId>block-mxbug6tb-tyj919g01</odeBlockId>
+      <blockName>Compositor e historia</blockName>
+      <iconName>mi-books_movies_and_music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbug6ta-an6bra60h</odePageId>
+          <odeBlockId>block-mxbug6tb-tyj919g01</odeBlockId>
+          <odeIdeviceId>idevice-mxbug6tb-hp42qbxf8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure exe-media position-center" style="width: 560px;"><iframe width="560" height="314" src="https://www.youtube.com/embed/Tjp8cj8Vzyo?list=RDTjp8cj8Vzyo&amp;start_radio=1" allowfullscreen="allowfullscreen"></iframe>
+<figcaption class="figcaption"><span class="title"><em>Davy Jones</em></span></figcaption>
+</figure>
+<p>Esta pieza llamada <em>Davy Jones</em> pertenece a la película de <em>Piratas del Caribe: El cofre del hombre muerto (2006)</em>, secuela de <em>Piratas del Caribe: La maldición de la Perla negra (2003)</em>. La partitura original es de Hans Zimmer. La original está compuesta en la tonalidad de re menor.</p>
+<p>Aquí está el audio que acompaña la partitura (con metrónomo).</p>
+<p><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-WithClick.mp3"></audio></p>
+<p>Sin metrónomo:</p>
+<p><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-NoClick.mp3"></audio></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxbug6tb-hp42qbxf8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure exe-media position-center\" style=\"width: 560px;\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/Tjp8cj8Vzyo?list=RDTjp8cj8Vzyo&amp;start_radio=1\" allowfullscreen=\"allowfullscreen\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"title\"><em>Davy Jones</em></span></figcaption>\n</figure>\n<p>Esta pieza llamada <em>Davy Jones</em> pertenece a la película de <em>Piratas del Caribe: El cofre del hombre muerto (2006)</em>, secuela de <em>Piratas del Caribe: La maldición de la Perla negra (2003)</em>. La partitura original es de Hans Zimmer. La original está compuesta en la tonalidad de re menor.</p>\n<p>Aquí está el audio que acompaña la partitura (con metrónomo).</p>\n<p><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-WithClick.mp3\"></audio></p>\n<p>Sin metrónomo:</p>\n<p><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-NoClick.mp3\"></audio></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxbug6ta-an6bra60h</odePageId>
+      <odeBlockId>block-mxbug6tb-33ehbkdlw</odeBlockId>
+      <blockName>PARTITURA COMPLETA</blockName>
+      <iconName>mi-queue_music</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxbug6ta-an6bra60h</odePageId>
+          <odeBlockId>block-mxbug6tb-33ehbkdlw</odeBlockId>
+          <odeIdeviceId>idevice-mxbug6tb-ahxb79bss</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>MUSESCORE</h3>
+<p><iframe width="100%" height="394" id="score-iframe" src="https://musescore.com/user/36438217/scores/41529477/embed" frameborder="0" allowfullscreen="allowfullscreen" allow="autoplay; fullscreen"></iframe><span><a href="https://musescore.com/user/36438217/scores/41529477/s/vKOLvf" target="_blank" rel="noopener">Davy Jones – Hans Zimmer</a> by <a href="https://musescore.com/user/36438217">Fernando Rouco</a></span></p>
+<h3>AUDIO</h3>
+<p><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-.mp3"></audio></p>
+<h3>PDF + IMPRIMIR</h3>
+<p><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ.pdf"></iframe><a href="{{context_path}}/content/resources/LAmourToujours/LT.pdf" title="LT.pdf"></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxbug6tb-ahxb79bss","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>MUSESCORE</h3>\n<p><iframe width=\"100%\" height=\"394\" id=\"score-iframe\" src=\"https://musescore.com/user/36438217/scores/41529477/embed\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\" allow=\"autoplay; fullscreen\"></iframe><span><a href=\"https://musescore.com/user/36438217/scores/41529477/s/vKOLvf\" target=\"_blank\" rel=\"noopener\">Davy Jones – Hans Zimmer</a> by <a href=\"https://musescore.com/user/36438217\">Fernando Rouco</a></span></p>\n<h3>AUDIO</h3>\n<p><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-.mp3\"></audio></p>\n<h3>PDF + IMPRIMIR</h3>\n<p><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ.pdf\"></iframe><a href=\"{{context_path}}/content/resources/LAmourToujours/LT.pdf\" title=\"LT.pdf\"></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl38y3u-yo0c3h8vy</odePageId>
+  <odeParentPageId>page-mxbug6ta-an6bra60h</odeParentPageId>
+  <pageName>Glockenspiel 1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glock. 1 + Metal. y Xil.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Glockenspiel 1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl38y3u-yo0c3h8vy</odePageId>
+      <odeBlockId>block-mwl4hp76-mksvc9nsz</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl38y3u-yo0c3h8vy</odePageId>
+          <odeBlockId>block-mwl4hp76-mksvc9nsz</odeBlockId>
+          <odeIdeviceId>idevice-mwl4hp76-kp2zvd5g6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_1.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/UipmDoeGUmw?list=PLGKgDX2V9UwI" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_1.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl4hp76-kp2zvd5g6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_1.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/UipmDoeGUmw?list=PLGKgDX2V9UwI\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_1.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl4x0o5-rbohggxi5</odePageId>
+  <odeParentPageId>page-mxbug6ta-an6bra60h</odeParentPageId>
+  <pageName>Glockenspiel 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Glockenspiel 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Glockenspiel 2</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl4x0o5-rbohggxi5</odePageId>
+      <odeBlockId>block-mwl4x0o5-7ig13ympe</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl4x0o5-rbohggxi5</odePageId>
+          <odeBlockId>block-mwl4x0o5-7ig13ympe</odeBlockId>
+          <odeIdeviceId>idevice-mwl4x0o5-b6ot53ram</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="600" height="300" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_2.pdf"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/Nbe80-nHTSg?list=PLGKgDX2V9UwI&amp;index=8" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_2.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl4x0o5-b6ot53ram","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"600\" height=\"300\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_2.pdf\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/Nbe80-nHTSg?list=PLGKgDX2V9UwI&amp;index=8\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Glockenspiel_2.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwl39rgy-cgc1xea8e</odePageId>
+  <odeParentPageId>page-mxbug6ta-an6bra60h</odeParentPageId>
+  <pageName>Xilófono Soprano</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono y Xilófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Xilófono Soprano</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwl39rgy-cgc1xea8e</odePageId>
+      <odeBlockId>block-mwl4hs4z-hp3utpkrg</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwl39rgy-cgc1xea8e</odePageId>
+          <odeBlockId>block-mwl4hs4z-hp3utpkrg</odeBlockId>
+          <odeIdeviceId>idevice-mwl4hs4z-1du6o84ft</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Xil._S.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/qu3-WeZdF5U?list=PLGKgDX2V9UwI&amp;index=3" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ-Xil._S.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mwl4hs4z-1du6o84ft","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Xil._S.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/qu3-WeZdF5U?list=PLGKgDX2V9UwI&amp;index=3\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Xil._S.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdif0ww-g15gnmr8i</odePageId>
+  <odeParentPageId>page-mxbug6ta-an6bra60h</odeParentPageId>
+  <pageName>Metalófono Soprano</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Soprano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Metalófono Soprano</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdif0ww-g15gnmr8i</odePageId>
+      <odeBlockId>block-mxdif0ww-hacj46hao</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdif0ww-g15gnmr8i</odePageId>
+          <odeBlockId>block-mxdif0ww-hacj46hao</odeBlockId>
+          <odeIdeviceId>idevice-mxdif0ww-xmf2wsbfu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Met._S.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/2-_oZR99qgM?list=PLGKgDX2V9UwI&amp;index=4" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ-Met._S.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdif0ww-xmf2wsbfu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Met._S.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/2-_oZR99qgM?list=PLGKgDX2V9UwI&amp;index=4\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Met._S.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdii8pv-aspiswx36</odePageId>
+  <odeParentPageId>page-mxbug6ta-an6bra60h</odeParentPageId>
+  <pageName>Xilófono Alto</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Xilófono Alto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdii8pv-aspiswx36</odePageId>
+      <odeBlockId>block-mxdii8pv-s6jgyn0z0</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdii8pv-aspiswx36</odePageId>
+          <odeBlockId>block-mxdii8pv-s6jgyn0z0</odeBlockId>
+          <odeIdeviceId>idevice-mxdii8pv-36upcxq5d</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Xil._A.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/JR4b46Jjsd0?list=PLGKgDX2V9UwI&amp;index=6" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ-Xil._A.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdii8pv-36upcxq5d","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Xil._A.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/JR4b46Jjsd0?list=PLGKgDX2V9UwI&amp;index=6\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Xil._A.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdijrh2-jbzo20g85</odePageId>
+  <odeParentPageId>page-mxbug6ta-an6bra60h</odeParentPageId>
+  <pageName>Metalófono Alto</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Alto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Metalófono Alto</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdijrh2-jbzo20g85</odePageId>
+      <odeBlockId>block-mxdijrh2-t5265aoh8</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdijrh2-jbzo20g85</odePageId>
+          <odeBlockId>block-mxdijrh2-t5265aoh8</odeBlockId>
+          <odeIdeviceId>idevice-mxdijrh2-qn2pbp3h0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Met._A.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/DNV-xbZlYis?list=PLGKgDX2V9UwI&amp;index=6" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ-Met._A.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdijrh2-qn2pbp3h0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Met._A.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/DNV-xbZlYis?list=PLGKgDX2V9UwI&amp;index=6\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Met._A.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdilj5z-1kq7uwjib</odePageId>
+  <odeParentPageId>page-mxbug6ta-an6bra60h</odeParentPageId>
+  <pageName>Xilófono Bajo</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Xilófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Xilófono Bajo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdilj5z-1kq7uwjib</odePageId>
+      <odeBlockId>block-mxdilj5z-k4c2bkxfg</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdilj5z-1kq7uwjib</odePageId>
+          <odeBlockId>block-mxdilj5z-k4c2bkxfg</odeBlockId>
+          <odeIdeviceId>idevice-mxdilj5z-7d29azrf4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Xil._B.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/otydefDAEY0?list=PLGKgDX2V9UwI&amp;index=7" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ-Xil._B.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdilj5z-7d29azrf4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Xil._B.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/otydefDAEY0?list=PLGKgDX2V9UwI&amp;index=7\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Xil._B.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdin7ln-r8b0bcedj</odePageId>
+  <odeParentPageId>page-mxbug6ta-an6bra60h</odeParentPageId>
+  <pageName>Metalófono Bajo</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metalófono Bajo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Metalófono Bajo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdin7ln-r8b0bcedj</odePageId>
+      <odeBlockId>block-mxdin7ln-59lycb2gp</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdin7ln-r8b0bcedj</odePageId>
+          <odeBlockId>block-mxdin7ln-59lycb2gp</odeBlockId>
+          <odeIdeviceId>idevice-mxdin7ln-03ferb9nh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Met._B.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/O8QBbKYBsCI?list=PLGKgDX2V9UwI&amp;index=8" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ-Met._B.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdin7ln-03ferb9nh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Met._B.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/O8QBbKYBsCI?list=PLGKgDX2V9UwI&amp;index=8\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Met._B.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxdio53d-ad6u59qkm</odePageId>
+  <odeParentPageId>page-mxbug6ta-an6bra60h</odeParentPageId>
+  <pageName>Piano</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Piano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Piano</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Piano</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxdio53d-ad6u59qkm</odePageId>
+      <odeBlockId>block-mxdio53d-rzbsx7hav</odeBlockId>
+      <blockName>Multimedia</blockName>
+      <iconName>mi-music_note</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxdio53d-ad6u59qkm</odePageId>
+          <odeBlockId>block-mxdio53d-rzbsx7hav</odeBlockId>
+          <odeIdeviceId>idevice-mxdio53d-twrslwcws</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3>AUDIO<br /><audio width="300" height="40" controls="controls" src="{{context_path}}/content/resources/DavyJones/DJ-Piano.mp3"></audio></h3>
+<h3><br /></h3>
+<h3>VIDEO<br /><iframe width="560" height="315" src="https://www.youtube.com/embed/SgFXqkR4SdA?list=PLGKgDX2V9UwI&amp;index=9" allowfullscreen="allowfullscreen"></iframe> </h3>
+<h3><br /></h3>
+<h3>PDF<br /><iframe width="800" height="600" src="{{context_path}}/content/resources/DavyJones/DJ-Piano.pdf"></iframe>  </h3>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-mxdio53d-twrslwcws","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3>AUDIO<br /><audio width=\"300\" height=\"40\" controls=\"controls\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Piano.mp3\"></audio></h3>\n<h3><br /></h3>\n<h3>VIDEO<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/SgFXqkR4SdA?list=PLGKgDX2V9UwI&amp;index=9\" allowfullscreen=\"allowfullscreen\"></iframe> </h3>\n<h3><br /></h3>\n<h3>PDF<br /><iframe width=\"800\" height=\"600\" src=\"{{context_path}}/content/resources/DavyJones/DJ-Piano.pdf\"></iframe>  </h3>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
